@@ -8254,7 +8254,7 @@
   },
   "g195107": {
    "addedAt": "2026-10-22T15:45:43.844Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -8263,6 +8263,11 @@
      "price": 133000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-05T04:24+09:00",
+     "price": 133000,
+     "status": "품절"
     }
    ],
    "img": "/_blob/bb5272f451c961b00fe6c9df39359efe",
@@ -8275,7 +8280,7 @@
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "유색석(작은 유색석 기준 추정)",
    "stoneValue": 500,
    "stones": "ダイヤモンド:総計0.45ct",
@@ -8798,7 +8803,7 @@
   },
   "g195853": {
    "addedAt": "2026-10-22T16:06:30.143Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -8806,6 +8811,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-05T04:24+09:00",
+     "price": 62000,
+     "status": "품절"
     }
    ],
    "img": "/_blob/dc18d194dd79ccf80e1f12b529f053ca",
@@ -8817,7 +8827,7 @@
    "price": 62000,
    "site": "그리버",
    "size": "ネックレスサイズ:約39-42cm トップデザインサイズ:約5.7×5.7mm",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 여러 알 0.22ct × ¥60,000/ct",
    "stoneValue": 13200,
    "stones": "ダイヤモンド:総計0.22ct",
@@ -12606,7 +12616,7 @@
   },
   "g201240": {
    "addedAt": "2026-10-22T16:56:03.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "condition": "※詳細はランク表をご確認下さい。 S",
    "currency": "JPY",
    "history": [
@@ -12614,6 +12624,11 @@
      "price": 42800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-05T04:24+09:00",
+     "price": 42800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/99bc0c4f083ad2a43122e4b77c38f5f3",
@@ -12627,7 +12642,7 @@
    "ptWatch": true,
    "site": "그리버",
    "size": "",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 0.33ct × ¥60,000/ct (여러 알 기준)",
    "stoneValue": 19800,
    "stones": "ダイヤモンド:総計0.33ct",
@@ -14161,15 +14176,20 @@
    "url": "https://www.greeber.net/c/blj/205608",
    "price": 68800,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-11-24T07:53+09:00",
      "price": 68800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-05T04:24+09:00",
+     "price": 68800,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-11-24T07:53+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "addedAt": "2026-11-23T22:53:14.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -17659,7 +17679,7 @@
   },
   "k2600063394931": {
    "addedAt": "2026-10-21T00:17:09.000Z",
-   "checkedAt": "2026-10-21T09:17+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "condition": "중고 A",
    "currency": "JPY",
    "fav": true,
@@ -17668,6 +17688,11 @@
      "price": 43000,
      "status": "판매중",
      "t": "2026-10-21T09:17+09:00"
+    },
+    {
+     "t": "2026-12-05T04:24+09:00",
+     "price": 43000,
+     "status": "품절"
     }
    ],
    "img": "/_blob/a2a66d7a4d7e13af305734303cc4d07e",
@@ -17680,7 +17705,7 @@
    "price": 43000,
    "site": "코메효",
    "size": "체인 폭 약 0.7mm",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "원석 없음",
    "stoneValue": 0,
    "stones": "",
@@ -24772,14 +24797,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-04T19:13+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -24790,7 +24815,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24799,7 +24824,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24808,7 +24833,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24817,7 +24842,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24826,7 +24851,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24835,7 +24860,7 @@
      "text": "Holiday SALE 11/21[sat]-12/25[fri] LINE友だち限定のお得なクーポンをゲット",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-04T19:13+09:00",
+     "lastSeen": "2026-12-05T04:24+09:00",
      "active": true
     },
     {
@@ -24855,22 +24880,22 @@
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-04T19:13+09:00",
-   "jpyKrw": 8.2414,
-   "rateDate": "2026-12-03",
+   "checkedAt": "2026-12-05T04:24+09:00",
+   "jpyKrw": 8.1953,
+   "rateDate": "2026-12-04",
    "source": "Frankfurter (ECB)",
-   "usdKrw": 1321.5
+   "usdKrw": 1319.85
   },
   "metal": {
    "auG": 20982.0,
-   "checkedAt": "2026-12-04T19:13+09:00",
+   "checkedAt": "2026-12-05T04:24+09:00",
    "ptG": 7771.0,
-   "rateDate": "2026-12-04",
+   "rateDate": "2026-12-05",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "꼭 사야 할 템 1 · 새 입고 2 · 품절 2",
-   "lastRun": "2026-12-04T19:13+09:00"
+   "lastChange": "즐겨찾기 변동 2 · 품절 3",
+   "lastRun": "2026-12-05T04:24+09:00"
   },
   "watch": {
    "alerted": [
@@ -25442,10 +25467,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 5,
-   "kDeepIdx": 4,
+   "gDeepPage": 9,
+   "kDeepIdx": 0,
    "lastBest": "코메효 2600071288895 K14 화이트골드 목걸이 ¥80,000 4.1g 0.92배",
-   "lastScan": "2026-12-04T19:13+09:00",
+   "lastScan": "2026-12-05T04:24+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
