@@ -3011,7 +3011,7 @@
   },
   "g190604": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -3020,6 +3020,11 @@
      "price": 68800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-05T19:32+09:00",
+     "price": 68800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/0b5638c46bf248328986553e9e59f1b3",
@@ -3033,7 +3038,7 @@
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "유색석(작은 유색석 기준 추정)",
    "stoneValue": 500,
    "stones": "ルビー/ダイヤモンドct数不明",
@@ -5547,7 +5552,7 @@
    "weight": "1.8g"
   },
   "g193415": {
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -5561,6 +5566,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 79800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-05T19:32+09:00",
+     "price": 79800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/9baf5446574543211218cd370ca2f0b4",
@@ -5568,13 +5578,11 @@
    "kind": "팔찌",
    "length": "손목 둘레 약 17–19cm",
    "material": "K18 화이트골드",
-   "mustBuy": true,
-   "mustBuyWhy": "가성비 0.88배 · S급",
    "order": 5,
    "price": 79800,
    "site": "그리버",
    "size": "디자인 폭 약 4.5mm",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 0.70ct(여러 알) × ¥60,000/ct",
    "stoneValue": 42000,
    "stones": "다이아 총 0.70ct",
@@ -15232,6 +15240,41 @@
    "valueNote": "원석 가치는 대략적인 추정치",
    "weight": "1.7g"
   },
+  "k2300006093463": {
+   "order": 995,
+   "kind": "귀걸이",
+   "site": "코메효",
+   "title": "K14 콤비골드 귀걸이 (2.6g)",
+   "jpTitle": "14KYG/K14YG ピアス",
+   "url": "https://komehyo.jp/product/230-000-609-3463/",
+   "price": 56000,
+   "currency": "JPY",
+   "status": "판매중",
+   "history": [
+    {
+     "t": "2026-12-05T19:32+09:00",
+     "price": 56000,
+     "status": "판매중"
+    }
+   ],
+   "checkedAt": "2026-12-05T19:32+09:00",
+   "addedAt": "2026-12-05T10:32:48.000Z",
+   "img": "",
+   "material": "K14 콤비골드",
+   "weight": "2.6g",
+   "length": "",
+   "size": "縦約x横約: 48.8mmx1.0mm",
+   "stones": "",
+   "stoneValue": 0,
+   "stoneBasis": "원석 없음",
+   "condition": "중고 B",
+   "store": "名古屋本店 本館",
+   "note": "할인 상품 감시로 자동 추가 (할인 30% (정가 ¥80,000), 가성비 1.69배) · 리스트 페이지에는 Claude 정기 확인 때 추가됨",
+   "valueNote": "원석 없는 금 제품이라 금값 비교가 정확한 편",
+   "origPrice": 80000,
+   "saleTag": "할인 30% (정가 ¥80,000)",
+   "thumb": "data:image/jpeg;base64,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"
+  },
   "k2300006294402": {
    "addedAt": "2026-10-21T06:53:42.000Z",
    "checkedAt": "2026-12-04T04:55+09:00",
@@ -15564,6 +15607,43 @@
    "thumb": "data:image/jpeg;base64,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",
    "mustBuy": true,
    "mustBuyWhy": "A급 · ¥30,000에서 30% 인하"
+  },
+  "k2300007321800": {
+   "order": 994,
+   "kind": "귀걸이",
+   "site": "코메효",
+   "title": "K14 화이트골드 귀걸이 (2.5g)",
+   "jpTitle": "K14WG フープ ピアス",
+   "url": "https://komehyo.jp/product/230-000-732-1800/",
+   "price": 52500,
+   "currency": "JPY",
+   "status": "판매중",
+   "history": [
+    {
+     "t": "2026-12-05T19:32+09:00",
+     "price": 52500,
+     "status": "판매중"
+    }
+   ],
+   "checkedAt": "2026-12-05T19:32+09:00",
+   "addedAt": "2026-12-05T10:32:48.000Z",
+   "img": "",
+   "material": "K14 화이트골드",
+   "weight": "2.5g",
+   "length": "",
+   "size": "縦約x横約: 24.7mmx2.8mm",
+   "stones": "",
+   "stoneValue": 0,
+   "stoneBasis": "원석 없음",
+   "condition": "중고 A",
+   "store": "名古屋本店 本館",
+   "note": "할인 상품 감시로 자동 추가 (할인 30% (정가 ¥75,000), 가성비 1.64배) · 리스트 페이지에는 Claude 정기 확인 때 추가됨",
+   "valueNote": "원석 없는 금 제품이라 금값 비교가 정확한 편",
+   "origPrice": 75000,
+   "saleTag": "할인 30% (정가 ¥75,000)",
+   "thumb": "data:image/jpeg;base64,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",
+   "mustBuy": true,
+   "mustBuyWhy": "A급 · ¥75,000에서 30% 인하"
   },
   "k2300007821522": {
    "order": 974,
@@ -16095,7 +16175,7 @@
    "url": "https://komehyo.jp/product/230-000-863-3759/",
    "price": 68200,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-10-31T00:17+09:00",
@@ -16111,9 +16191,14 @@
      "t": "2026-11-28T08:41+09:00",
      "price": 68200,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-05T19:32+09:00",
+     "price": 68200,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-11-28T08:41+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "addedAt": "2026-10-30T15:17:13.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -24848,14 +24933,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-05T11:01+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -24866,7 +24951,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24875,7 +24960,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24884,7 +24969,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24893,7 +24978,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24902,7 +24987,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24911,7 +24996,7 @@
      "text": "Holiday SALE 11/21[sat]-12/25[fri] LINE友だち限定のお得なクーポンをゲット",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-05T11:01+09:00",
+     "lastSeen": "2026-12-05T19:32+09:00",
      "active": true
     },
     {
@@ -24931,7 +25016,7 @@
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-05T11:01+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "jpyKrw": 8.1953,
    "rateDate": "2026-12-04",
    "source": "Frankfurter (ECB)",
@@ -24939,14 +25024,14 @@
   },
   "metal": {
    "auG": 21837.0,
-   "checkedAt": "2026-12-05T11:01+09:00",
+   "checkedAt": "2026-12-05T19:32+09:00",
    "ptG": 8108.0,
    "rateDate": "2026-12-05",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "꼭 사야 할 템 8 · 새 입고 1",
-   "lastRun": "2026-12-05T11:01+09:00"
+   "lastChange": "꼭 사야 할 템 1 · 즐겨찾기 변동 2 · 새 입고 2 · 품절 1",
+   "lastRun": "2026-12-05T19:32+09:00"
   },
   "watch": {
    "alerted": [
@@ -25503,7 +25588,9 @@
     "g206260",
     "k2600071288895",
     "k2600077905505",
-    "k2700044156432"
+    "k2700044156432",
+    "k2300007321800",
+    "k2300006093463"
    ],
    "criteria": "K18·K14 골드(색상 무관) 목걸이(길이 제한 없음)·팔찌·펜던트·귀걸이(찝는 형식 제외), 할로우(속 빈) 제품 제외, 가성비(금+원석 추정 가치 대비) 1.40배 이하(할인 상품은 1.70배 이하, 브랜드 할인 상품은 2.30배, 취향 디자인 할인 상품은 2.00배 이하), ¥80,000 이하 · 코메효·그리버(할인 상품은 전체 페이지 순환) → 셀비",
    "design": {
@@ -25519,10 +25606,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 1,
-   "kDeepIdx": 4,
-   "lastBest": "코메효 2700044156432 K14 콤비골드 귀걸이 ¥52,500 2.5g 1.64배",
-   "lastScan": "2026-12-05T11:01+09:00",
+   "gDeepPage": 5,
+   "kDeepIdx": 0,
+   "lastBest": "코메효 2300007321800 K14 화이트골드 귀걸이 ¥52,500 2.5g 1.64배",
+   "lastScan": "2026-12-05T19:32+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
