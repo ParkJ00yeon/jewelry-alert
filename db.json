@@ -13332,7 +13332,7 @@
   },
   "g202047": {
    "addedAt": "2026-10-21T00:50:31.000Z",
-   "checkedAt": "2026-12-17T16:07+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "condition": "※詳細はランク表をご確認下さい。 S",
    "currency": "JPY",
    "history": [
@@ -13345,6 +13345,11 @@
      "t": "2026-12-17T16:07+09:00",
      "price": 53000,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-19T19:39+09:00",
+     "price": 53000,
+     "status": "품절"
     }
    ],
    "img": "/_blob/178dcc8a82aaa2e222338e2a509e717c",
@@ -13357,7 +13362,7 @@
    "price": 53000,
    "site": "그리버",
    "size": "",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 0.50ct × ¥60,000/ct (여러 알 기준)",
    "stoneValue": 30000,
    "stones": "ダイヤモンド:総計0.50ct",
@@ -13365,9 +13370,7 @@
    "title": "K18 화이트골드 다이아 0.50ct 펜던트 (1.5g)",
    "url": "https://www.greeber.net/c/genj/202047",
    "valueNote": "원석 가치는 대략적인 추정치",
-   "weight": "1.5g",
-   "mustBuy": true,
-   "mustBuyWhy": "가성비 0.98배 · S급"
+   "weight": "1.5g"
   },
   "g202273": {
    "order": 857,
@@ -21304,7 +21307,7 @@
   },
   "s260323037": {
    "addedAt": "2026-10-22T16:35:52.106Z",
-   "checkedAt": "2026-11-26T23:20+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "condition": "A 랭크",
    "currency": "JPY",
    "fav": true,
@@ -21323,6 +21326,11 @@
      "t": "2026-11-26T23:20+09:00",
      "price": 89815,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-19T19:39+09:00",
+     "price": 89815,
+     "status": "품절"
     }
    ],
    "img": "/_blob/335b17ed4949f6f58d6b8983e143044d",
@@ -21334,7 +21342,7 @@
    "price": 89815,
    "site": "셀비",
    "size": "",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 여러 알 0.24ct × ¥60,000/ct + 유색석 ¥1,000",
    "stoneValue": 15400,
    "stones": "",
@@ -26061,7 +26069,7 @@
   },
   "s260811148": {
    "addedAt": "2026-10-20T02:05:20.940Z",
-   "checkedAt": "2026-12-18T17:42+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "condition": "중고 A",
    "currency": "JPY",
    "fav": true,
@@ -26085,6 +26093,11 @@
      "t": "2026-12-18T17:42+09:00",
      "price": 44275,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-19T19:39+09:00",
+     "price": 44275,
+     "status": "품절"
     }
    ],
    "img": "/_blob/32fd8b16d312c266a788405f012687a3",
@@ -26097,16 +26110,14 @@
    "price": 44275,
    "site": "셀비",
    "size": "펜던트 세로 약 2.0mm × 가로 약 39.0mm",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "여러 알 다이아 총 0.30ct × ¥60,000/ct",
    "stoneValue": 18000,
    "stones": "다이아몬드 계 0.30ct (그라데이션 배치, 컬러 aa~a+/a-브라운, 클래리티 AA)",
    "store": "오카치마치점",
    "title": "K18WG 다이아 0.30ct U라인 목걸이",
    "url": "https://www.selby.shop/products/260811-148?pr_prod_strat=similar&pr_rec_id=f2705401a&pr_rec_pid=8950946693310&pr_ref_pid=8989021470910&pr_seq=uniform",
-   "weight": "1.9g",
-   "mustBuy": true,
-   "mustBuyWhy": "가성비 0.92배 · A급 · ¥60,900에서 27% 인하 (3개 모두 충족)"
+   "weight": "1.9g"
   },
   "s260811154": {
    "order": 1061,
@@ -27760,14 +27771,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-19T13:56+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "f631c2ac93bd",
      "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "site": "셀비",
      "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
      "url": "https://www.selby.shop/"
@@ -27777,7 +27788,7 @@
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -27788,7 +27799,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27797,7 +27808,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27806,7 +27817,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27815,7 +27826,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27824,7 +27835,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27833,7 +27844,7 @@
      "text": "Holiday SALE 11/21[sat]-12/25[fri] LINE友だち限定のお得なクーポンをゲット",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27842,7 +27853,7 @@
      "text": "ジュエリーMORE10%オフ",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-17T16:07+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     },
     {
@@ -27851,7 +27862,7 @@
      "text": "ジュエリーMORE10%OFF",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-13T10:30+09:00",
-     "lastSeen": "2026-12-19T13:56+09:00",
+     "lastSeen": "2026-12-19T19:39+09:00",
      "active": true
     }
    ],
@@ -27862,7 +27873,7 @@
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-19T13:56+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "jpyKrw": 8.3285,
    "rateDate": "2026-12-18",
    "source": "Frankfurter (ECB)",
@@ -27870,14 +27881,14 @@
   },
   "metal": {
    "auG": 21224.0,
-   "checkedAt": "2026-12-19T13:56+09:00",
+   "checkedAt": "2026-12-19T19:39+09:00",
    "ptG": 7860.0,
    "rateDate": "2026-12-19",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "꼭 사야 할 템 2 · 즐겨찾기 변동 1 · 새 입고 4 · 인하·재판매 1 · 품절 1",
-   "lastRun": "2026-12-19T13:56+09:00"
+   "lastChange": "즐겨찾기 변동 2 · 품절 1",
+   "lastRun": "2026-12-19T19:39+09:00"
   },
   "watch": {
    "alerted": [
@@ -28521,10 +28532,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 1,
-   "kDeepIdx": 4,
+   "gDeepPage": 5,
+   "kDeepIdx": 0,
    "lastBest": "셀비 260714004 K18 화이트골드 귀걸이 ¥48,301 1.5g 0.61배",
-   "lastScan": "2026-12-19T13:56+09:00",
+   "lastScan": "2026-12-19T19:39+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
