@@ -28600,14 +28600,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-22T23:55+09:00",
+   "checkedAt": "2026-12-23T05:47+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "f631c2ac93bd",
      "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
-     "lastSeen": "2026-12-22T23:55+09:00",
+     "lastSeen": "2026-12-23T05:47+09:00",
      "site": "셀비",
      "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
      "url": "https://www.selby.shop/"
@@ -28617,7 +28617,7 @@
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-22T23:55+09:00",
+     "lastSeen": "2026-12-23T05:47+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -28697,27 +28697,26 @@
    ],
    "sites": [
     "셀비",
-    "그리버",
-    "코메효"
+    "그리버"
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-22T23:55+09:00",
-   "jpyKrw": 8.2492,
-   "rateDate": "2026-12-21",
+   "checkedAt": "2026-12-23T05:47+09:00",
+   "jpyKrw": 8.2808,
+   "rateDate": "2026-12-22",
    "source": "Frankfurter (ECB)",
-   "usdKrw": 1333.26
+   "usdKrw": 1338.88
   },
   "metal": {
    "auG": 20810.0,
-   "checkedAt": "2026-12-22T23:55+09:00",
+   "checkedAt": "2026-12-23T05:47+09:00",
    "ptG": 7777.0,
-   "rateDate": "2026-12-22",
+   "rateDate": "2026-12-23",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
    "lastChange": "즐겨찾기 변동 2",
-   "lastRun": "2026-12-22T23:55+09:00"
+   "lastRun": "2026-12-23T05:47+09:00"
   },
   "watch": {
    "alerted": [
@@ -29382,10 +29381,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 1,
-   "kDeepIdx": 0,
+   "gDeepPage": 5,
+   "kDeepIdx": 4,
    "lastBest": "셀비 260811168 K18 핑크골드 목걸이 ¥31,625 1.5g 0.86배",
-   "lastScan": "2026-12-22T23:55+09:00",
+   "lastScan": "2026-12-23T05:47+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
