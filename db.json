@@ -393,7 +393,7 @@
   },
   "e_298721981536": {
    "addedAt": "2026-10-20T00:45:10.844Z",
-   "checkedAt": "2026-11-20T08:46+09:00",
+   "checkedAt": "2026-12-25T01:22+09:00",
    "condition": "중고 A (신품 마감)",
    "currency": "JPY",
    "history": [
@@ -406,6 +406,11 @@
      "t": "2026-11-20T08:46+09:00",
      "price": 40000,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-25T01:22+09:00",
+     "price": 40000,
+     "status": "품절"
     }
    ],
    "img": "/_blob/c004741fd9cfabd65000b4962742f4ae",
@@ -418,7 +423,7 @@
    "price": 40000,
    "site": "코메효",
    "size": "최대 폭 약 2.8mm",
-   "status": "판매중",
+   "status": "품절",
    "stoneBasis": "다이아 캐럿 미표기, 약 0.03ct로 추정",
    "stoneValue": 1800,
    "stones": "다이아 (캐럿 각인 없음)",
@@ -427,9 +432,7 @@
    "url": "https://komehyo.jp/product/230-000-331-8736/",
    "valueNote": "4°C 브랜드 값 포함",
    "weight": "1.1g",
-   "origPrice": 50000,
-   "mustBuy": true,
-   "mustBuyWhy": "A급 · ¥50,000에서 20% 인하"
+   "origPrice": 50000
   },
   "e_407231828829": {
    "addedAt": "2026-10-20T00:38:02.828Z",
@@ -18494,6 +18497,43 @@
    "saleTag": "할인 30% (정가 ¥43,000)",
    "thumb": "data:image/jpeg;base64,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"
   },
+  "k2300009243872": {
+   "order": 1091,
+   "kind": "귀걸이",
+   "site": "코메효",
+   "title": "K18 화이트골드 다이아 0.26ct 귀걸이 (1.6g)",
+   "jpTitle": "K18WG クロス ダイヤモンド ピアス 0.26CT",
+   "url": "https://komehyo.jp/product/230-000-924-3872/",
+   "price": 49000,
+   "currency": "JPY",
+   "status": "판매중",
+   "history": [
+    {
+     "t": "2026-12-25T01:22+09:00",
+     "price": 49000,
+     "status": "판매중"
+    }
+   ],
+   "checkedAt": "2026-12-25T01:22+09:00",
+   "addedAt": "2026-12-24T16:22:40.000Z",
+   "img": "",
+   "material": "K18 화이트골드",
+   "weight": "1.6g",
+   "length": "",
+   "size": "縦約x横約: 14.2mmx10.4mm",
+   "stones": "ダイヤモンド 0.26CT",
+   "stoneValue": 15600,
+   "stoneBasis": "다이아 0.26ct × ¥60,000/ct (여러 알 기준)",
+   "condition": "중고 A",
+   "store": "名古屋本店 本館",
+   "note": "할인 상품 감시로 자동 추가 (할인 30% (정가 ¥70,000), 가성비 1.19배) · 리스트 페이지에는 Claude 정기 확인 때 추가됨",
+   "valueNote": "원석 가치는 대략적인 추정치",
+   "origPrice": 70000,
+   "saleTag": "할인 30% (정가 ¥70,000)",
+   "thumb": "data:image/jpeg;base64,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",
+   "mustBuy": true,
+   "mustBuyWhy": "A급 · ¥70,000에서 30% 인하"
+  },
   "k2300009249799": {
    "order": 1058,
    "kind": "귀걸이",
@@ -28800,24 +28840,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-24T17:42+09:00",
+   "checkedAt": "2026-12-25T01:22+09:00",
    "items": [
-    {
-     "active": true,
-     "firstSeen": "2026-10-23T10:40+09:00",
-     "id": "f631c2ac93bd",
-     "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
-     "lastSeen": "2026-12-24T17:42+09:00",
-     "site": "셀비",
-     "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
-     "url": "https://www.selby.shop/"
-    },
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -28828,7 +28858,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28837,7 +28867,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28846,7 +28876,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28855,7 +28885,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28864,7 +28894,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28873,7 +28903,7 @@
      "text": "Holiday SALE 11/21[sat]-12/25[fri] LINE友だち限定のお得なクーポンをゲット",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28882,7 +28912,7 @@
      "text": "ジュエリーMORE10%オフ",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-17T16:07+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
     },
     {
@@ -28891,33 +28921,42 @@
      "text": "ジュエリーMORE10%OFF",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-13T10:30+09:00",
-     "lastSeen": "2026-12-24T17:42+09:00",
+     "lastSeen": "2026-12-25T01:22+09:00",
      "active": true
+    },
+    {
+     "active": true,
+     "firstSeen": "2026-10-23T10:40+09:00",
+     "id": "f631c2ac93bd",
+     "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
+     "lastSeen": "2026-12-24T17:42+09:00",
+     "site": "셀비",
+     "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
+     "url": "https://www.selby.shop/"
     }
    ],
    "sites": [
-    "셀비",
     "그리버",
     "코메효"
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-24T17:42+09:00",
-   "jpyKrw": 8.2757,
-   "rateDate": "2026-12-23",
+   "checkedAt": "2026-12-25T01:22+09:00",
+   "jpyKrw": 8.2416,
+   "rateDate": "2026-12-24",
    "source": "Frankfurter (ECB)",
-   "usdKrw": 1338.7
+   "usdKrw": 1334.75
   },
   "metal": {
    "auG": 21189.0,
-   "checkedAt": "2026-12-24T17:42+09:00",
+   "checkedAt": "2026-12-25T01:22+09:00",
    "ptG": 8235.0,
-   "rateDate": "2026-12-24",
+   "rateDate": "2026-12-25",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "꼭 사야 할 템 2 · 새 입고 1 · 플래티넘 새 입고 1 · 품절 2",
-   "lastRun": "2026-12-24T17:42+09:00"
+   "lastChange": "꼭 사야 할 템 1 · 새 입고 1 · 품절 1",
+   "lastRun": "2026-12-25T01:22+09:00"
   },
   "watch": {
    "alerted": [
@@ -29571,7 +29610,8 @@
     "s260625188",
     "k2700044038592",
     "g199132",
-    "s260820092"
+    "s260820092",
+    "k2300009243872"
    ],
    "criteria": "K18·K14 골드(색상 무관) 목걸이(길이 제한 없음)·팔찌·펜던트·귀걸이(찝는 형식 제외), 할로우(속 빈) 제품 제외, 가성비(금+원석 추정 가치 대비) 1.40배 이하(할인 상품은 1.70배 이하, 브랜드 할인 상품은 2.30배, 취향 디자인 할인 상품은 2.00배 이하), ¥80,000 이하 · 코메효·그리버(할인 상품은 전체 페이지 순환) → 셀비",
    "design": {
@@ -29587,10 +29627,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 5,
-   "kDeepIdx": 4,
-   "lastBest": "그리버 199132 Pt850 플래티넘 목걸이 ¥71,000 5.1g 1.96배 / 셀비 260714004 K18 화이트골드 귀걸이 ¥48,301 1.5g 0.61배",
-   "lastScan": "2026-12-24T17:42+09:00",
+   "gDeepPage": 9,
+   "kDeepIdx": 0,
+   "lastBest": "코메효 2300009243872 K18 화이트골드 귀걸이 ¥49,000 1.6g 1.19배",
+   "lastScan": "2026-12-25T01:22+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
