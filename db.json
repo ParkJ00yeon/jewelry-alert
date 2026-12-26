@@ -1296,7 +1296,7 @@
   },
   "g187042": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -1305,6 +1305,11 @@
      "price": 49800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/ea8889e9e786b0860014227a78d55d9d",
@@ -1314,7 +1319,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.22배, 브랜드·취향 디자인)",
    "order": 728,
-   "price": 49800,
+   "price": 39800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -1326,11 +1331,13 @@
    "title": "K18 옐로우골드 다이아 0.10ct 목걸이 41cm (2g)",
    "url": "https://www.greeber.net/c/blj/187042",
    "valueNote": "원석 가치는 대략적인 추정치",
-   "weight": "2g"
+   "weight": "2g",
+   "mustBuy": true,
+   "mustBuyWhy": "가성비 1.06배 · S급"
   },
   "g187048": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -1338,6 +1345,11 @@
      "price": 49800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/e06b38f852bb213302ed5834611b063f",
@@ -1347,7 +1359,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.27배, 브랜드·취향 디자인)",
    "order": 727,
-   "price": 49800,
+   "price": 39800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -1776,7 +1788,7 @@
   },
   "g187481": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -1785,6 +1797,11 @@
      "price": 55800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 49800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/74b1bd6d0b60f91ec2ae6aa2a7b89df1",
@@ -1793,10 +1810,10 @@
    "length": "",
    "material": "K18 화이트골드",
    "mustBuy": true,
-   "mustBuyWhy": "가성비 0.95배 · S급",
+   "mustBuyWhy": "가성비 0.85배 · S급",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 0.92배)",
    "order": 751,
-   "price": 55800,
+   "price": 49800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -1812,7 +1829,7 @@
   },
   "g187511": {
    "addedAt": "2026-10-20T23:42:03.057Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A",
    "currency": "JPY",
    "fav": true,
@@ -1826,6 +1843,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 75800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 69800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/60a51201b8d52bbaf9b39ffc187db5ab",
@@ -1834,7 +1856,7 @@
    "length": "약 38/42cm",
    "material": "K18 옐로·화이트·핑크골드",
    "order": 55,
-   "price": 75800,
+   "price": 69800,
    "site": "그리버",
    "size": "펜던트 약 2.5×20.8mm",
    "status": "판매중",
@@ -2819,7 +2841,7 @@
   },
   "g190117": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -2828,6 +2850,11 @@
      "price": 68800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 59800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/370d34fd77cdc9377b5748a46abd5ea7",
@@ -2837,7 +2864,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.19배, 브랜드)",
    "order": 703,
-   "price": 68800,
+   "price": 59800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -3059,7 +3086,7 @@
   },
   "g190601": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -3067,6 +3094,11 @@
      "price": 46800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 42800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/3f99077cc8630e17aff1211064a4f935",
@@ -3076,7 +3108,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.38배, 브랜드)",
    "order": 686,
-   "price": 46800,
+   "price": 42800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -3132,7 +3164,7 @@
   },
   "g190611": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-11-25T21:39+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -3146,6 +3178,11 @@
      "t": "2026-11-25T21:39+09:00",
      "price": 49800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 45800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/848bfdd8c96ac37a6c9498b6b3d9c070",
@@ -3155,7 +3192,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.66배, 브랜드)",
    "order": 692,
-   "price": 49800,
+   "price": 45800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -3210,7 +3247,7 @@
   },
   "g190621": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-12-24T00:42+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -3223,6 +3260,11 @@
      "t": "2026-12-24T00:42+09:00",
      "price": 53800,
      "status": "품절"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 49800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/f9b7c9d5a550a396d8176b09e1af4dd0",
@@ -3232,7 +3274,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.30배, 브랜드·취향 디자인)",
    "order": 698,
-   "price": 53800,
+   "price": 49800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -3287,7 +3329,7 @@
   },
   "g190653": {
    "addedAt": "2026-10-22T15:10:43.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "※詳細はランク表をご確認下さい。 S",
    "currency": "JPY",
    "fav": true,
@@ -3301,6 +3343,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 39800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 35800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/3890566fd24d9ed32179eb7812239511",
@@ -3310,7 +3357,7 @@
    "material": "K18 옐로우골드",
    "note": "비슷한 디자인 감시로 자동 추가 (품절된 그리버 밀그레인 다이아 목걸이와 비슷, ¥5만 이하)",
    "order": 456,
-   "price": 39800,
+   "price": 35800,
    "similarTo": "g197074",
    "site": "그리버",
    "size": "",
@@ -3818,7 +3865,7 @@
   },
   "g191002": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-11-25T21:39+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -3831,6 +3878,11 @@
      "t": "2026-11-25T21:39+09:00",
      "price": 25800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 22800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/bf214f0e39767d7487bb4b45872a45a5",
@@ -3840,7 +3892,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.59배, 브랜드·취향 디자인)",
    "order": 671,
-   "price": 25800,
+   "price": 22800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -4121,7 +4173,7 @@
   },
   "g191677": {
    "addedAt": "2026-10-22T16:17:33.394Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A 랭크",
    "currency": "JPY",
    "fav": true,
@@ -4130,6 +4182,11 @@
      "price": 89800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 79800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/d8bbea883be3c92d6d13bfb1f20114cd",
@@ -4138,7 +4195,7 @@
    "length": "",
    "material": "K18 옐로골드 / Pt950 플래티넘",
    "order": 524,
-   "price": 89800,
+   "price": 79800,
    "site": "그리버",
    "size": "リングサイズ:実寸7号 デザイン幅:約6.0mm リング腹側幅:約2.1mm",
    "status": "판매중",
@@ -4460,7 +4517,7 @@
   },
   "g192156": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -4468,6 +4525,11 @@
      "price": 46800,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/1fd3346ff8a5709ab61162479c060f87",
@@ -4477,7 +4539,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.31배, 브랜드·취향 디자인)",
    "order": 678,
-   "price": 46800,
+   "price": 39800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -4881,7 +4943,7 @@
    "title": "K18 화이트골드 다이아 0.22ct 목걸이 40cm (2.2g)",
    "jpTitle": "ポンテヴェキオ ネックレス ダイヤ ダイヤモンド 0.22ct 3P K18WG 【中古】BLJ 限界値下げ品",
    "url": "https://www.greeber.net/c/blj/192743",
-   "price": 79800,
+   "price": 69800,
    "currency": "JPY",
    "status": "판매중",
    "history": [
@@ -4889,9 +4951,14 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 79800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 69800,
+     "status": "판매중"
     }
    ],
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "addedAt": "2026-10-29T09:49:19.000Z",
    "img": "",
    "material": "K18 화이트골드",
@@ -5320,7 +5387,7 @@
   },
   "g193219": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -5334,6 +5401,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 56800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 52800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/7d7009512cfdc54c92681434a1003164",
@@ -5343,7 +5415,7 @@
    "material": "K18 핑크골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.44배, 브랜드·취향 디자인)",
    "order": 632,
-   "price": 56800,
+   "price": 52800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -5556,7 +5628,7 @@
   },
   "g193410": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -5569,6 +5641,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 56800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 49800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/a9829a0e6bab7c129b8c6f65fd2008e9",
@@ -5578,7 +5655,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.36배, 브랜드·취향 디자인)",
    "order": 631,
-   "price": 56800,
+   "price": 49800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -5591,7 +5668,9 @@
    "title": "Pt850 플래티넘 다이아 0.27ct 목걸이 40cm (2.9g)",
    "url": "https://www.greeber.net/c/blj/193410",
    "valueNote": "플래티넘 시세 기준 · 원석 가치는 대략적인 추정치",
-   "weight": "2.9g"
+   "weight": "2.9g",
+   "mustBuy": true,
+   "mustBuyWhy": "가성비 1.05배 · S급"
   },
   "g193412": {
    "addedAt": "2026-10-22T16:55:31.000Z",
@@ -5751,7 +5830,7 @@
   },
   "g193422": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -5765,6 +5844,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 59800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 53800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/50de8993149177cfda0fbb7e60076d23",
@@ -5774,7 +5858,7 @@
    "material": "K18 골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 2.00배, 취향 디자인)",
    "order": 636,
-   "price": 59800,
+   "price": 53800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -5966,7 +6050,7 @@
    "title": "K18 옐로우골드 다이아 0.19ct 목걸이 42cm (2.5g)",
    "jpTitle": "TASAKI タサキ ネックレス ダイヤ ダイヤモンド 0.19ct 3P K18YG 【中古】BLJ 限界値下げ品",
    "url": "https://www.greeber.net/c/blj/193624",
-   "price": 79800,
+   "price": 69800,
    "currency": "JPY",
    "status": "판매중",
    "history": [
@@ -5974,9 +6058,14 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 79800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 69800,
+     "status": "판매중"
     }
    ],
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "addedAt": "2026-10-29T09:49:19.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -5995,7 +6084,7 @@
   },
   "g193729": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -6004,6 +6093,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 55800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/aabc0a878fdae02217624282388c3d38",
@@ -6012,10 +6106,10 @@
    "length": "",
    "material": "Pt900 플래티넘",
    "mustBuy": true,
-   "mustBuyWhy": "가성비 0.78배 · S급",
+   "mustBuyWhy": "가성비 0.70배 · S급",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 0.76배)",
    "order": 572,
-   "price": 62000,
+   "price": 55800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -6150,7 +6244,7 @@
   },
   "g193896": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-12-24T17:42+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -6168,6 +6262,11 @@
      "t": "2026-12-24T17:42+09:00",
      "price": 53800,
      "status": "품절"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 49800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/cbad9bb831c89dd165c3bfd129bb92a2",
@@ -6177,7 +6276,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.61배, 브랜드·취향 디자인)",
    "order": 644,
-   "price": 53800,
+   "price": 49800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -6231,7 +6330,7 @@
   },
   "g194000": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -6240,6 +6339,11 @@
      "price": 53000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 49800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/f6fa9e805ed00c8ff80f9cfcb105d979",
@@ -6249,7 +6353,7 @@
    "material": "K18 콤비골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.78배, 취향 디자인)",
    "order": 615,
-   "price": 53000,
+   "price": 49800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -6543,7 +6647,7 @@
   },
   "g194249": {
    "addedAt": "2026-10-22T15:48:11.327Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -6551,6 +6655,11 @@
      "price": 39000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 35800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/4b82c74acd14ec4ef2235a047d375e4e",
@@ -6559,7 +6668,7 @@
    "length": "40cm",
    "material": "Pt850 플래티넘",
    "order": 472,
-   "price": 39000,
+   "price": 35800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -6769,7 +6878,7 @@
   },
   "g194280": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -6782,6 +6891,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 55800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 48800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/91d030265573f4d4eb93805c87771397",
@@ -6791,7 +6905,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 2.15배, 브랜드)",
    "order": 616,
-   "price": 55800,
+   "price": 48800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -6935,7 +7049,7 @@
    "title": "K18 옐로우골드 다이아 목걸이 40cm (1.1g)",
    "jpTitle": "ヴァンドーム ネックレス ダイヤ ダイヤモンド ドロップオブガーランド K18YG 【中古】BLJ/GENJ 限界値下げ品",
    "url": "https://www.greeber.net/c/blj/194294",
-   "price": 46800,
+   "price": 39800,
    "currency": "JPY",
    "status": "판매중",
    "history": [
@@ -6953,9 +7067,14 @@
      "t": "2026-12-02T08:02+09:00",
      "price": 46800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
-   "checkedAt": "2026-12-02T08:02+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "addedAt": "2026-10-29T09:49:19.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -6970,7 +7089,9 @@
    "note": "브랜드 할인 상품 감시로 자동 추가 (가격 인하 상품(値下げ品), 가성비 2.23배) · 리스트 페이지에는 Claude 정기 확인 때 추가됨",
    "valueNote": "원석 가치는 대략적인 추정치",
    "saleTag": "가격 인하 상품(値下げ品)",
-   "thumb": "data:image/jpeg;base64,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"
+   "thumb": "data:image/jpeg;base64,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",
+   "mustBuy": true,
+   "mustBuyWhy": "S급 · ¥46,800에서 15% 인하"
   },
   "g194301": {
    "addedAt": "2026-10-22T16:55:31.000Z",
@@ -7013,7 +7134,7 @@
   },
   "g194307": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-29T18:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -7026,6 +7147,11 @@
      "t": "2026-10-29T18:49+09:00",
      "price": 44800,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 35800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/e9373d1165e4688181160f2bfb2e0cbb",
@@ -7035,7 +7161,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.89배, 브랜드)",
    "order": 617,
-   "price": 44800,
+   "price": 35800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -7130,7 +7256,7 @@
   },
   "g194335": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-12-24T06:14+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -7149,6 +7275,11 @@
      "t": "2026-12-24T06:14+09:00",
      "price": 36800,
      "status": "품절"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 29800,
+     "status": "품절"
     }
    ],
    "img": "/_blob/7ec70e451517e1b872e04c5dda041cf4",
@@ -7158,7 +7289,7 @@
    "material": "K18 핑크골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 2.13배, 브랜드·취향 디자인)",
    "order": 643,
-   "price": 36800,
+   "price": 29800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -7575,7 +7706,7 @@
   },
   "g194408": {
    "addedAt": "2026-10-22T15:46:38.073Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -7584,6 +7715,11 @@
      "price": 35000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 32800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/fc9486f1714bb1063911db2e15f5f88b",
@@ -7592,7 +7728,7 @@
    "length": "40cm",
    "material": "K18 옐로우골드",
    "order": 471,
-   "price": 35000,
+   "price": 32800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -8290,7 +8426,7 @@
   },
   "g194924": {
    "addedAt": "2026-10-22T15:54:58.262Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -8299,6 +8435,11 @@
      "price": 101000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 95800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/c91b19240893592460b7be3b011bf5a3",
@@ -8307,7 +8448,7 @@
    "length": "42cm",
    "material": "K18 화이트골드",
    "order": 487,
-   "price": 101000,
+   "price": 95800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -8588,7 +8729,7 @@
   },
   "g195569": {
    "addedAt": "2026-10-22T16:04:25.807Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -8596,6 +8737,11 @@
      "price": 53000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 45800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/9068d1bf8c4db37bfa4d055cc1f5a05a",
@@ -8604,7 +8750,7 @@
    "length": "약 47cm",
    "material": "Pt950 플래티넘 / Pt850 플래티넘",
    "order": 501,
-   "price": 53000,
+   "price": 45800,
    "site": "그리버",
    "size": "ネックレスサイズ:約47cm ※スライドアジャスター付き トップデザインサイズ:約3.4×25.3mm",
    "status": "판매중",
@@ -8816,7 +8962,7 @@
   },
   "g195794": {
    "addedAt": "2026-10-22T16:07:11.535Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -8824,6 +8970,11 @@
      "price": 44000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/79c5cbdd40c0e5075c228508eab432d0",
@@ -8832,7 +8983,7 @@
    "length": "약 38/41cm",
    "material": "Pt950 플래티넘 / Pt850 플래티넘",
    "order": 508,
-   "price": 44000,
+   "price": 39800,
    "site": "그리버",
    "size": "ネックレスサイズ:約38/41cm ※トップにスライドアジャスター付き トップデザインサイズ:約12.2×9.4mm",
    "status": "판매중",
@@ -8882,7 +9033,7 @@
   },
   "g195809": {
    "addedAt": "2026-10-22T16:08:50.878Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -8890,6 +9041,11 @@
      "price": 115000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 98000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/a981da8072a7257fd12f9975d7563015",
@@ -8898,7 +9054,7 @@
    "length": "약 18cm",
    "material": "K18 화이트골드",
    "order": 511,
-   "price": 115000,
+   "price": 98000,
    "site": "그리버",
    "size": "腕周り(内周):約18cm デザイン幅:約8.0mm",
    "status": "판매중",
@@ -9144,7 +9300,7 @@
   },
   "g196671": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -9152,6 +9308,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 58800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/b9a68988187cf9b698493b85d9a94b83",
@@ -9161,7 +9322,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.08배, 브랜드)",
    "order": 573,
-   "price": 62000,
+   "price": 58800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9177,7 +9338,7 @@
   },
   "g196705": {
    "addedAt": "2026-10-22T15:41:10.635Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -9185,6 +9346,11 @@
      "price": 39000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 36800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/d8c881acac841c29e6819868d01bd14f",
@@ -9193,7 +9359,7 @@
    "length": "40cm",
    "material": "K18 화이트골드",
    "order": 465,
-   "price": 39000,
+   "price": 36800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9246,7 +9412,7 @@
   },
   "g196713": {
    "addedAt": "2026-10-22T15:40:20.860Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -9255,6 +9421,11 @@
      "price": 80000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 75800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/5c69bf09e84a980841807f2a1c5db999",
@@ -9263,7 +9434,7 @@
    "length": "40cm",
    "material": "K18 핑크골드",
    "order": 464,
-   "price": 80000,
+   "price": 75800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9279,7 +9450,7 @@
   },
   "g196769": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -9287,6 +9458,11 @@
      "price": 71000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 65800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/fff2bbc87ecb346cd619aec1fb2c0760",
@@ -9296,7 +9472,7 @@
    "material": "Pt850 플래티넘",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.26배)",
    "order": 559,
-   "price": 71000,
+   "price": 65800,
    "ptWatch": true,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
@@ -9352,7 +9528,7 @@
   },
   "g196854": {
    "addedAt": "2026-10-22T16:12:28.700Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "AB 랭크",
    "currency": "JPY",
    "fav": true,
@@ -9361,6 +9537,11 @@
      "price": 124000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 110000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/d7be442e30a9dfcc8fe1d9762c16a262",
@@ -9369,7 +9550,7 @@
    "length": "",
    "material": "K18 옐로골드",
    "order": 517,
-   "price": 124000,
+   "price": 110000,
    "site": "그리버",
    "size": "リングサイズ:実寸13号 デザイン幅:約3.4mm リング腹側幅:約1.4mm",
    "status": "판매중",
@@ -9419,7 +9600,7 @@
   },
   "g196916": {
    "addedAt": "2026-10-22T15:44:39.615Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "AB",
    "currency": "JPY",
    "history": [
@@ -9427,6 +9608,11 @@
      "price": 304000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 288000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/3e2c256935a3a24a18c91bd8b1a7f9a7",
@@ -9435,7 +9621,7 @@
    "length": "44cm",
    "material": "Pt850 플래티넘",
    "order": 467,
-   "price": 304000,
+   "price": 288000,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9451,7 +9637,7 @@
   },
   "g196921": {
    "addedAt": "2026-10-22T16:01:15.474Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -9460,6 +9646,11 @@
      "price": 169000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 158000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/92025d58fe519f181148174f686fa1c9",
@@ -9468,7 +9659,7 @@
    "length": "약 41cm",
    "material": "K18 옐로골드",
    "order": 496,
-   "price": 169000,
+   "price": 158000,
    "site": "그리버",
    "size": "ネックレスサイズ:約41cm",
    "status": "판매중",
@@ -9519,7 +9710,7 @@
   },
   "g196941": {
    "addedAt": "2026-10-22T15:58:44.535Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -9527,6 +9718,11 @@
      "price": 97000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 89800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/03377254d9571bc1f73f53758d97f287",
@@ -9535,7 +9731,7 @@
    "length": "약 39cm",
    "material": "K18 옐로골드",
    "order": 493,
-   "price": 97000,
+   "price": 89800,
    "site": "그리버",
    "size": "ネックレスサイズ:約39cm バチカンを含むトップ全長:約11.7mm",
    "status": "판매중",
@@ -9549,7 +9745,7 @@
   },
   "g196948": {
    "addedAt": "2026-10-22T15:52:19.213Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A",
    "currency": "JPY",
    "fav": true,
@@ -9558,6 +9754,11 @@
      "price": 133000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 125000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/9825bfcb65d8cef941311289745cae20",
@@ -9566,7 +9767,7 @@
    "length": "41cm",
    "material": "Pt850 플래티넘",
    "order": 480,
-   "price": 133000,
+   "price": 125000,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9621,7 +9822,7 @@
   },
   "g196959": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -9630,6 +9831,11 @@
      "price": 58000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 54800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/2120e61a927bfce72d010f7761deaed7",
@@ -9639,7 +9845,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.32배, 브랜드)",
    "order": 567,
-   "price": 58000,
+   "price": 54800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9693,7 +9899,7 @@
   },
   "g196991": {
    "addedAt": "2026-10-22T15:54:38.214Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -9702,6 +9908,11 @@
      "price": 35000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 25800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/2f6cb545182d2edcaf599bdcb09ed277",
@@ -9710,7 +9921,7 @@
    "length": "41cm",
    "material": "K18 옐로우골드",
    "order": 486,
-   "price": 35000,
+   "price": 25800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9726,7 +9937,7 @@
   },
   "g196994": {
    "addedAt": "2026-10-22T16:15:12.600Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A 랭크",
    "currency": "JPY",
    "history": [
@@ -9734,6 +9945,11 @@
      "price": 53000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 45800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/2d5b5f78cb36263584d487e8ea9f93e2",
@@ -9742,7 +9958,7 @@
    "length": "약 37/41cm",
    "material": "Pt900 플래티넘 / Pt850 플래티넘",
    "order": 521,
-   "price": 53000,
+   "price": 45800,
    "site": "그리버",
    "size": "ネックレスサイズ:約37/41cm トップデザインサイズ:約7.7×7.5mm",
    "status": "판매중",
@@ -9867,7 +10083,7 @@
   },
   "g197178": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -9875,6 +10091,11 @@
      "price": 80000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 72800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/0cf20df149723b86253f683864c56ac2",
@@ -9884,7 +10105,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.34배)",
    "order": 563,
-   "price": 80000,
+   "price": 72800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9900,7 +10121,7 @@
   },
   "g197179": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -9908,6 +10129,11 @@
      "price": 71000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 65800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/fb3043da8333be2193365bd0bd898e40",
@@ -9917,7 +10143,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.32배)",
    "order": 568,
-   "price": 71000,
+   "price": 65800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -9933,7 +10159,7 @@
   },
   "g197202": {
    "addedAt": "2026-10-22T15:59:07.140Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -9942,6 +10168,11 @@
      "price": 71000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 65800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/f90dd238d5e0b154f4d53498a730ad92",
@@ -9950,7 +10181,7 @@
    "length": "약 36-41cm",
    "material": "K18 옐로골드",
    "order": 494,
-   "price": 71000,
+   "price": 65800,
    "site": "그리버",
    "size": "ネックレスサイズ:約36-41cm",
    "status": "판매중",
@@ -10039,7 +10270,7 @@
   },
   "g197256": {
    "addedAt": "2026-10-22T16:08:17.950Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A 랭크",
    "currency": "JPY",
    "history": [
@@ -10047,6 +10278,11 @@
      "price": 88000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 79800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/4cda41f71c2861b1642d25c61bb97304",
@@ -10055,7 +10291,7 @@
    "length": "",
    "material": "Pt950 플래티넘",
    "order": 510,
-   "price": 88000,
+   "price": 79800,
    "site": "그리버",
    "size": "リングサイズ:実寸12.5号 デザイン幅:約7.4mm リング腹側幅:約3.4mm",
    "status": "판매중",
@@ -10103,7 +10339,7 @@
   },
   "g197318": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-12-10T03:50+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -10122,6 +10358,11 @@
      "t": "2026-12-10T03:50+09:00",
      "price": 62000,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 53800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/68d5426bc61d6bdaf6e6f6cde1c9e74c",
@@ -10131,7 +10372,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.47배)",
    "order": 562,
-   "price": 62000,
+   "price": 53800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -10143,7 +10384,9 @@
    "title": "K18 화이트골드 유색석 펜던트 (2.4g)",
    "url": "https://www.greeber.net/c/genj/197318",
    "valueNote": "원석 가치는 대략적인 추정치",
-   "weight": "2.4g"
+   "weight": "2.4g",
+   "mustBuy": true,
+   "mustBuyWhy": "S급 · ¥62,000에서 13% 인하"
   },
   "g197366": {
    "addedAt": "2026-10-22T15:51:32.992Z",
@@ -10220,7 +10463,7 @@
   },
   "g197458": {
    "addedAt": "2026-10-22T16:01:40.620Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10229,6 +10472,11 @@
      "price": 142000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 128000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/451485cdc1e07b22919ad1389cc79cf9",
@@ -10237,7 +10485,7 @@
    "length": "약 36/40cm",
    "material": "K18 옐로골드",
    "order": 497,
-   "price": 142000,
+   "price": 128000,
    "site": "그리버",
    "size": "ネックレスサイズ:約36/40cm トップデザインサイズ:約9.9×11.8mm",
    "status": "판매중",
@@ -10317,7 +10565,7 @@
   },
   "g197504": {
    "addedAt": "2026-10-22T16:12:11.645Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10326,6 +10574,11 @@
      "price": 124000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 108000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/b970f574995115bdd7e39fcd08fec568",
@@ -10334,7 +10587,7 @@
    "length": "약 45cm",
    "material": "K18 옐로골드",
    "order": 516,
-   "price": 124000,
+   "price": 108000,
    "site": "그리버",
    "size": "ネックレスサイズ:約45cm ※スライドアジャスター付き バチカンを含むトップ全長:約19.2mm ※トップ取り外し不可",
    "status": "판매중",
@@ -10348,7 +10601,7 @@
   },
   "g197507": {
    "addedAt": "2026-10-22T15:51:13.784Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -10357,6 +10610,11 @@
      "price": 115000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 108000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/72bd3cb169ff11bdc91afa729b460832",
@@ -10365,7 +10623,7 @@
    "length": "40cm",
    "material": "K18 옐로우골드",
    "order": 478,
-   "price": 115000,
+   "price": 108000,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -10456,7 +10714,7 @@
   },
   "g197729": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -10465,6 +10723,11 @@
      "price": 41000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 29800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/3612341cb4b2a6a002b5b89f659480b4",
@@ -10474,7 +10737,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 0.86배, 취향 디자인)",
    "order": 571,
-   "price": 41000,
+   "price": 29800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -10491,7 +10754,7 @@
   },
   "g197852": {
    "addedAt": "2026-10-22T16:09:14.788Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10500,6 +10763,11 @@
      "price": 124000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 110000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/337dd5687e1de63238724c6b40f82030",
@@ -10508,7 +10776,7 @@
    "length": "약 17.5cm",
    "material": "K18 화이트골드",
    "order": 512,
-   "price": 124000,
+   "price": 110000,
    "site": "그리버",
    "size": "腕周り(内周):約17.5cm デザイン幅:約3.0mm",
    "status": "판매중",
@@ -10522,7 +10790,7 @@
   },
   "g197858": {
    "addedAt": "2026-10-22T16:03:33.794Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10531,6 +10799,11 @@
      "price": 214000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 198000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/38a7f62844f5585f2de28068d9ae20d1",
@@ -10539,7 +10812,7 @@
    "length": "약 42cm",
    "material": "K18 옐로골드",
    "order": 500,
-   "price": 214000,
+   "price": 198000,
    "site": "그리버",
    "size": "ネックレスサイズ:約42cm ネックレス幅:約1.9mm 留め具幅:約3.9mm",
    "status": "판매중",
@@ -10592,7 +10865,7 @@
   },
   "g197952": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -10600,6 +10873,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 55800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/b607cb7a0921bd0d320ca53408adb5e7",
@@ -10609,7 +10887,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.60배, 브랜드)",
    "order": 566,
-   "price": 62000,
+   "price": 55800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -10625,7 +10903,7 @@
   },
   "g197978": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -10634,6 +10912,11 @@
      "price": 33000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 29800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/ab7f8efbac48fb56abf9605cc2b43b6c",
@@ -10643,7 +10926,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.28배, 브랜드)",
    "order": 564,
-   "price": 33000,
+   "price": 29800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -10696,7 +10979,7 @@
   },
   "g198048": {
    "addedAt": "2026-10-22T15:58:07.194Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10705,6 +10988,11 @@
      "price": 151000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 138000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/992a896853acb29bec0adec604c50c17",
@@ -10713,7 +11001,7 @@
    "length": "약 41cm",
    "material": "K18 옐로골드",
    "order": 491,
-   "price": 151000,
+   "price": 138000,
    "site": "그리버",
    "size": "ネックレスサイズ:約41cm トップデザインサイズ:直径約4.9mm",
    "status": "판매중",
@@ -10802,7 +11090,7 @@
   },
   "g198059": {
    "addedAt": "2026-10-22T15:50:57.680Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -10811,6 +11099,11 @@
      "price": 44000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 38800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/5d6534b3793203b552da99dff9d0f5a9",
@@ -10819,7 +11112,7 @@
    "length": "",
    "material": "K18 옐로우골드",
    "order": 477,
-   "price": 44000,
+   "price": 38800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "폭 약 9.0mm",
@@ -10943,7 +11236,7 @@
   },
   "g198140": {
    "addedAt": "2026-10-22T16:05:12.980Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -10951,6 +11244,11 @@
      "price": 331000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 298000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/22d33088f9fea7a9054ca6f90ea8b6f4",
@@ -10959,7 +11257,7 @@
    "length": "",
    "material": "K18 핑크골드",
    "order": 504,
-   "price": 331000,
+   "price": 298000,
    "site": "그리버",
    "size": "-",
    "status": "판매중",
@@ -10973,7 +11271,7 @@
   },
   "g198145": {
    "addedAt": "2026-10-22T16:10:10.264Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "fav": true,
@@ -10982,6 +11280,11 @@
      "price": 88000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 79800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/816f7704d348d015db0d534e0c333f2f",
@@ -10990,7 +11293,7 @@
    "length": "약 44cm",
    "material": "K18 화이트골드",
    "order": 513,
-   "price": 88000,
+   "price": 79800,
    "site": "그리버",
    "size": "ネックレスサイズ:約44cm ネックレス幅:約1.6mm 留め具幅:約4.0mm",
    "status": "판매중",
@@ -11004,7 +11307,7 @@
   },
   "g198164": {
    "addedAt": "2026-10-22T15:53:39.263Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -11012,6 +11315,11 @@
      "price": 70000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 65800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/761e5c1fc04ddcac4bd26f0c315e4480",
@@ -11020,7 +11328,7 @@
    "length": "39cm",
    "material": "K18 옐로우골드",
    "order": 484,
-   "price": 70000,
+   "price": 65800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -11036,7 +11344,7 @@
   },
   "g198175": {
    "addedAt": "2026-10-22T16:16:41.666Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S 랭크",
    "currency": "JPY",
    "history": [
@@ -11044,6 +11352,11 @@
      "price": 42000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 37800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/0b22c7a6e4f14d701529d07f9a2daba2",
@@ -11052,7 +11365,7 @@
    "length": "약 43cm",
    "material": "Pt950 플래티넘 / Pt850 플래티넘",
    "order": 523,
-   "price": 42000,
+   "price": 37800,
    "site": "그리버",
    "size": "ネックレスサイズ:約43cm ※スライドアジャスター付き トップデザインサイズ:直径約9.4mm",
    "status": "판매중",
@@ -11503,7 +11816,7 @@
   },
   "g198589": {
    "addedAt": "2026-10-22T15:50:33.768Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "A",
    "currency": "JPY",
    "history": [
@@ -11511,6 +11824,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 58800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/a1388aab11c4649fe7d50f01222b914e",
@@ -11519,7 +11837,7 @@
    "length": "40cm",
    "material": "Pt850 플래티넘",
    "order": 476,
-   "price": 62000,
+   "price": 58800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -11573,7 +11891,7 @@
   },
   "g198828": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "history": [
@@ -11581,6 +11899,11 @@
      "price": 62000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 53800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/dfbf1d1189934648768a24f167da4e21",
@@ -11590,7 +11913,7 @@
    "material": "K18 화이트골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.76배, 브랜드)",
    "order": 560,
-   "price": 62000,
+   "price": 53800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "",
@@ -12116,7 +12439,7 @@
   },
   "g199273": {
    "addedAt": "2026-10-22T16:55:31.000Z",
-   "checkedAt": "2026-10-23T01:55+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -12125,6 +12448,11 @@
      "price": 44000,
      "status": "판매중",
      "t": "2026-10-23T01:55+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 39800,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/0f277d8bf52fce4a4308626ebddbffd3",
@@ -12134,7 +12462,7 @@
    "material": "K18 옐로우골드",
    "note": "세일 전체 확인으로 추가 (가격 인하 상품(値下げ品), 가성비 1.33배, 브랜드)",
    "order": 558,
-   "price": 44000,
+   "price": 39800,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "폭 약 2.2mm",
@@ -12223,7 +12551,7 @@
   },
   "g199562": {
    "addedAt": "2026-10-22T15:52:39.216Z",
-   "checkedAt": "2026-10-23T00:56+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "condition": "S",
    "currency": "JPY",
    "fav": true,
@@ -12232,6 +12560,11 @@
      "price": 214000,
      "status": "판매중",
      "t": "2026-10-23T00:56+09:00"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 198000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/1f97cb74d906487325afffb3a1e9ebd4",
@@ -12240,7 +12573,7 @@
    "length": "76cm",
    "material": "K18 화이트골드",
    "order": 481,
-   "price": 214000,
+   "price": 198000,
    "saleTag": "가격 인하 상품(値下げ品)",
    "site": "그리버",
    "size": "폭 약 2.8mm",
@@ -15617,7 +15950,7 @@
    "title": "K18 옐로우골드 유색석 목걸이 50cm (17.5g)",
    "jpTitle": "トルマリン マルチカラー ネックレス K18YG 【中古】GENJ 大幅値下げ品",
    "url": "https://www.greeber.net/c/genj/60612",
-   "price": 29000,
+   "price": 19800,
    "currency": "JPY",
    "status": "판매중",
    "history": [
@@ -15625,9 +15958,14 @@
      "t": "2026-10-23T10:49+09:00",
      "price": 29000,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-26T17:31+09:00",
+     "price": 19800,
+     "status": "판매중"
     }
    ],
-   "checkedAt": "2026-10-23T10:49+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "addedAt": "2026-10-23T01:49:17.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -29289,24 +29627,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-26T10:40+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "items": [
-    {
-     "active": true,
-     "firstSeen": "2026-10-23T10:40+09:00",
-     "id": "f631c2ac93bd",
-     "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
-     "lastSeen": "2026-12-26T10:40+09:00",
-     "site": "셀비",
-     "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
-     "url": "https://www.selby.shop/"
-    },
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -29317,7 +29645,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29326,7 +29654,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29335,7 +29663,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29344,7 +29672,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29353,7 +29681,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29362,7 +29690,16 @@
      "text": "ジュエリー最大50%オフ",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-26T10:40+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
+     "active": true
+    },
+    {
+     "id": "ab91ca5b4eab",
+     "site": "코메효",
+     "text": "エルメス限定クーポン",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2026-12-26T17:31+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
     },
     {
@@ -29371,8 +29708,18 @@
      "text": "ジュエリーMORE10%OFF",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-13T10:30+09:00",
-     "lastSeen": "2026-12-26T10:40+09:00",
+     "lastSeen": "2026-12-26T17:31+09:00",
      "active": true
+    },
+    {
+     "active": true,
+     "firstSeen": "2026-10-23T10:40+09:00",
+     "id": "f631c2ac93bd",
+     "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
+     "lastSeen": "2026-12-26T10:40+09:00",
+     "site": "셀비",
+     "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
+     "url": "https://www.selby.shop/"
     },
     {
      "id": "78ac444c644f",
@@ -29394,13 +29741,12 @@
     }
    ],
    "sites": [
-    "셀비",
     "그리버",
     "코메효"
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-26T10:40+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "jpyKrw": 8.2416,
    "rateDate": "2026-12-24",
    "source": "Frankfurter (ECB)",
@@ -29408,14 +29754,14 @@
   },
   "metal": {
    "auG": 21045.0,
-   "checkedAt": "2026-12-26T10:40+09:00",
+   "checkedAt": "2026-12-26T17:31+09:00",
    "ptG": 8232.0,
    "rateDate": "2026-12-26",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "새 이벤트 1 · 꼭 사야 할 템 2 · 즐겨찾기 변동 1 · 새 입고 2",
-   "lastRun": "2026-12-26T10:40+09:00"
+   "lastChange": "새 이벤트 1 · 꼭 사야 할 템 4 · 즐겨찾기 변동 34 · 인하·재판매 30 · 품절 2",
+   "lastRun": "2026-12-26T17:31+09:00"
   },
   "watch": {
    "alerted": [
@@ -30091,10 +30437,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 9,
-   "kDeepIdx": 0,
+   "gDeepPage": 1,
+   "kDeepIdx": 4,
    "lastBest": "코메효 2600079810081 K14 화이트골드 목걸이 ¥42,000 2.2g 1.27배 / 셀비 260714004 K18 화이트골드 귀걸이 ¥48,301 1.5g 0.61배",
-   "lastScan": "2026-12-26T10:40+09:00",
+   "lastScan": "2026-12-26T17:31+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
