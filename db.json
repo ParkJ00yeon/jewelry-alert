@@ -166,7 +166,7 @@
   },
   "e_178512030160": {
    "addedAt": "2026-10-20T00:41:46.083Z",
-   "checkedAt": "2026-12-15T08:22+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "condition": "중고 A (신품 마감)",
    "currency": "JPY",
    "fav": true,
@@ -180,6 +180,11 @@
      "t": "2026-12-15T08:22+09:00",
      "price": 25000,
      "status": "품절"
+    },
+    {
+     "t": "2026-12-28T06:23+09:00",
+     "price": 25000,
+     "status": "판매중"
     }
    ],
    "img": "/_blob/1f102496b7d5526208dbd2126b4aa6eb",
@@ -192,7 +197,7 @@
    "price": 25000,
    "site": "코메효",
    "size": "최대 폭 약 2.4mm",
-   "status": "품절",
+   "status": "판매중",
    "stoneBasis": "원석 없음",
    "stoneValue": 0,
    "stones": "없음",
@@ -21488,7 +21493,7 @@
    "url": "https://komehyo.jp/product/270-003-975-5985/",
    "price": 100000,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-11-20T08:46+09:00",
@@ -21499,9 +21504,14 @@
      "t": "2026-12-26T06:31+09:00",
      "price": 100000,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-28T06:23+09:00",
+     "price": 100000,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-12-26T06:31+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "addedAt": "2026-11-19T23:46:01.000Z",
    "img": "",
    "material": "K14 콤비골드",
@@ -29117,7 +29127,7 @@
    "url": "https://www.selby.shop/products/261002-099",
    "price": 39600,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-10-27T13:52+09:00",
@@ -29128,9 +29138,14 @@
      "t": "2026-12-27T11:49+09:00",
      "price": 39600,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-28T06:23+09:00",
+     "price": 39600,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-12-27T11:49+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "addedAt": "2026-10-27T04:52:32.000Z",
    "img": "",
    "material": "K18 핑크골드",
@@ -29337,15 +29352,20 @@
    "url": "https://www.selby.shop/products/261018-001",
    "price": 63860,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-11-12T11:52+09:00",
      "price": 63860,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-28T06:23+09:00",
+     "price": 63860,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-11-12T11:52+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "addedAt": "2026-11-12T02:52:03.000Z",
    "img": "",
    "material": "K18 옐로우골드",
@@ -29639,15 +29659,20 @@
    "url": "https://www.selby.shop/products/261113-068",
    "price": 76220,
    "currency": "JPY",
-   "status": "판매중",
+   "status": "품절",
    "history": [
     {
      "t": "2026-12-12T18:25+09:00",
      "price": 76220,
      "status": "판매중"
+    },
+    {
+     "t": "2026-12-28T06:23+09:00",
+     "price": 76220,
+     "status": "품절"
     }
    ],
-   "checkedAt": "2026-12-12T18:25+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "addedAt": "2026-12-12T09:25:11.000Z",
    "img": "",
    "material": "K14 화이트골드",
@@ -29836,14 +29861,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2026-12-28T01:55+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
@@ -29854,7 +29879,7 @@
      "text": "【期間限定】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29863,7 +29888,7 @@
      "text": "5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29872,7 +29897,7 @@
      "text": "【5,000円以上購入で送料無料】",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29881,7 +29906,7 @@
      "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-11-21T12:54+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29890,7 +29915,7 @@
      "text": "Countdown Week 12/26[FRI]-12/31[WED] LINE友達限定のお得なクーポンをGET",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-10-27T05:07+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29899,7 +29924,7 @@
      "text": "ジュエリー最大50%オフ",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-26T10:40+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29908,7 +29933,7 @@
      "text": "エルメス限定クーポン",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-26T17:31+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29917,7 +29942,7 @@
      "text": "ジュエリーMORE10%OFF",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-13T10:30+09:00",
-     "lastSeen": "2026-12-28T01:55+09:00",
+     "lastSeen": "2026-12-28T06:23+09:00",
      "active": true
     },
     {
@@ -29955,7 +29980,7 @@
    ]
   },
   "fx": {
-   "checkedAt": "2026-12-28T01:55+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "jpyKrw": 8.2416,
    "rateDate": "2026-12-24",
    "source": "Frankfurter (ECB)",
@@ -29963,14 +29988,14 @@
   },
   "metal": {
    "auG": 21045.0,
-   "checkedAt": "2026-12-28T01:55+09:00",
+   "checkedAt": "2026-12-28T06:23+09:00",
    "ptG": 8232.0,
    "rateDate": "2026-12-28",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "품절 4",
-   "lastRun": "2026-12-28T01:55+09:00"
+   "lastChange": "즐겨찾기 변동 1 · 품절 4",
+   "lastRun": "2026-12-28T06:23+09:00"
   },
   "watch": {
    "alerted": [
@@ -30650,10 +30675,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 1,
-   "kDeepIdx": 4,
+   "gDeepPage": 5,
+   "kDeepIdx": 0,
    "lastBest": "셀비 260714004 K18 화이트골드 귀걸이 ¥48,301 1.5g 0.61배",
-   "lastScan": "2026-12-28T01:55+09:00",
+   "lastScan": "2026-12-28T06:23+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
