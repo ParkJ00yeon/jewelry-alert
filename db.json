@@ -30114,14 +30114,14 @@
  },
  "meta": {
   "events": {
-   "checkedAt": "2027-01-01T08:51+09:00",
+   "checkedAt": "2027-01-01T15:36+09:00",
    "items": [
     {
      "active": true,
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "f631c2ac93bd",
      "ko": "LINE 친구 추가 시 ¥3,000 할인 쿠폰 증정",
-     "lastSeen": "2027-01-01T08:51+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
      "site": "셀비",
      "text": "LINEお友達追加で、¥3,000OFFクーポンを進呈！",
      "url": "https://www.selby.shop/"
@@ -30131,10 +30131,64 @@
      "firstSeen": "2026-10-23T10:40+09:00",
      "id": "ba077cfa03df",
      "ko": "구매 후 리뷰를 쓰면 다음 구매에 쓸 1,000엔 포인트 지급 (상시)",
-     "lastSeen": "2027-01-01T08:51+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
      "site": "그리버",
      "text": "次回ご利用頂ける1000円分のポイントが",
      "url": "https://www.greeber.net/"
+    },
+    {
+     "id": "8e59c10c1c1f",
+     "site": "코메효",
+     "text": "【期間限定】",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
+    },
+    {
+     "id": "4d5661cc0048",
+     "site": "코메효",
+     "text": "5,000円以上購入で送料無料",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
+    },
+    {
+     "id": "5558054eef64",
+     "site": "코메효",
+     "text": "【5,000円以上購入で送料無料】",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
+    },
+    {
+     "id": "ecb8d796e60b",
+     "site": "코메효",
+     "text": "KOMEHYO ONLINEの商品を5,000円以上購入で送料無料",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
+    },
+    {
+     "id": "fb09dc2580ff",
+     "site": "코메효",
+     "text": "※送料無料はご注文最終確認画面で適用されます",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
+    },
+    {
+     "id": "55c226901ea8",
+     "site": "코메효",
+     "text": "初売り LINE友達限定のお得なクーポンをGET",
+     "url": "https://komehyo.jp/",
+     "firstSeen": "2027-01-01T15:36+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
+     "active": true
     },
     {
      "id": "a1235407f02e",
@@ -30142,7 +30196,7 @@
      "text": "ジュエリー最大50%オフ",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-26T10:40+09:00",
-     "lastSeen": "2027-01-01T08:51+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
      "active": true
     },
     {
@@ -30151,7 +30205,7 @@
      "text": "エルメス限定クーポン",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-26T17:31+09:00",
-     "lastSeen": "2027-01-01T08:51+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
      "active": true
     },
     {
@@ -30160,7 +30214,7 @@
      "text": "ジュエリーMORE10%OFF",
      "url": "https://komehyo.jp/",
      "firstSeen": "2026-12-13T10:30+09:00",
-     "lastSeen": "2027-01-01T08:51+09:00",
+     "lastSeen": "2027-01-01T15:36+09:00",
      "active": true
     }
    ],
@@ -30171,7 +30225,7 @@
    ]
   },
   "fx": {
-   "checkedAt": "2027-01-01T08:51+09:00",
+   "checkedAt": "2027-01-01T15:36+09:00",
    "jpyKrw": 8.1695,
    "rateDate": "2026-12-31",
    "source": "Frankfurter (ECB)",
@@ -30179,14 +30233,14 @@
   },
   "metal": {
    "auG": 20673.0,
-   "checkedAt": "2027-01-01T08:51+09:00",
+   "checkedAt": "2027-01-01T15:36+09:00",
    "ptG": 8258.0,
    "rateDate": "2027-01-01",
    "source": "다나카귀금속 소매가(세금 포함, 1g)"
   },
   "run": {
-   "lastChange": "품절 1",
-   "lastRun": "2027-01-01T08:51+09:00"
+   "lastChange": "새 이벤트 6",
+   "lastRun": "2027-01-01T15:36+09:00"
   },
   "watch": {
    "alerted": [
@@ -30872,10 +30926,10 @@
      "g201222"
     ]
    },
-   "gDeepPage": 1,
-   "kDeepIdx": 0,
-   "lastBest": "셀비 260714004 K18 화이트골드 귀걸이 ¥48,301 1.5g 0.62배",
-   "lastScan": "2027-01-01T08:51+09:00",
+   "gDeepPage": 5,
+   "kDeepIdx": 4,
+   "lastBest": "셀비 260820008 K18 화이트골드 목걸이 ¥59,772 2.7g 1.00배",
+   "lastScan": "2027-01-01T15:36+09:00",
    "maxPrice": 80000,
    "maxRatio": 1.4,
    "minLengthCm": 0,
